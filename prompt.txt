@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast": one original line, 160 characters or fewer, in the toaster's first-person voice, written by main.py to /output/entry.txt.
